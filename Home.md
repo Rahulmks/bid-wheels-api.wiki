@@ -99,7 +99,7 @@ GET /user/getOrder/1
 
 Example Response
 ```json
-{
+[{
   "orderId": 101,
   "userId": 1,
   "source": "place 1",
@@ -110,7 +110,7 @@ Example Response
   "description": "Load details",
   "status": "created",
   "createdDate": "2025-01-07"
-}
+}]
 ```
 
 ### Error Response:
