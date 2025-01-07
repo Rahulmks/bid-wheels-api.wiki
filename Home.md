@@ -17,6 +17,13 @@ POST /login?username=john.doe&password=password123
   - Body: user object.
 
 Example Response:
-   ```json
-{"name":"Rahul"}
+```json
+{"name":"example"
+ "email": "example@gmail.com"
+ "personId": 1
+ "userId": 1
+ "driverId": 1
+ "personType": "user"
+}
+```
 
