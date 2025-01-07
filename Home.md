@@ -57,7 +57,7 @@ Example Request
 ```
 
 ### Success Response:
-  - Status: `201 OK`
+  - Status: `201 Created`
 
 ### Error Response:
   - Status: `Error status code`
