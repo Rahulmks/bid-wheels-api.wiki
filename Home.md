@@ -38,3 +38,37 @@ Example Response:
 }
 ```
 
+## POST /createOrder/{userId}
+- **Description**: Creating a new order by the user
+
+### Request:
+  - Body: request order object
+Example Request
+```
+{
+ "source": "place 1",
+ "destination": "place 2",
+ "userId": 1,
+ "gpsCoordinates": "111, 122, 124",
+ "vehicleType": "small",
+ "prefferedTime": "2",
+ "description": "Load details"
+}
+```
+
+### Success Response:
+  - Status: `201 OK`
+
+### Error Response:
+  - Status: `Error status code`
+  - Body: error object.
+
+Example Error Response:
+```json
+{
+ "title": "Error title",
+ "detail": "Error message",
+ "statusCode": 500
+}
+```
+
