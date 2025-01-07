@@ -1,6 +1,6 @@
 # API Endpoints
 
-## POST /login 
+## 1. POST /login 
 ```http 
 POST  /login
 ```
@@ -41,7 +41,7 @@ Example Response:
 }
 ```
 
-## POST /createOrder/{userId}
+## 2. POST /createOrder/{userId}
 ```http
 POST /createOrder/{userId}
 ```
