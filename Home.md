@@ -2,7 +2,7 @@
 
 ## POST /login 
 ```http 
-/login?username=john.doe&password=password123
+POST  /login?username=john.doe&password=password123
 ```
 - **Description**: Authenticates the user using the provided username and password.
 
@@ -42,6 +42,9 @@ Example Response:
 ```
 
 ## POST /createOrder/{userId}
+```http
+POST /createOrder/{userId}
+```
 - **Description**: Creating a new order by the user
 
 ### Request:
