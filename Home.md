@@ -1,6 +1,6 @@
 # API Endpoints
 
-## POST /login
+## POST /login ```http /login?username=john.doe&password=password123```
 - **Description**: Authenticates the user using the provided username and password.
 
 ### Request:
