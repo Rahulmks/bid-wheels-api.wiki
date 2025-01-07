@@ -78,3 +78,51 @@ Example Error Response:
 }
 ```
 
+## 3. GET /user/getOrder/{userId}
+```http
+GET /user/getOrder/{userId}
+```
+- **Description**: Return list created orders by the user
+
+### Request:
+  - Path: 
+   -userId(Integer): 1
+
+Example Request
+```http
+GET /user/getOrder/1
+```
+
+### Success Response:
+  - Status: `200 Ok`
+  - Body: List of order object
+
+Example Response
+```json
+{
+  "orderId": 101,
+  "userId": 1,
+  "source": "place 1",
+  "destination": "place 2",
+  "gpsCoordinates": "111, 122, 124",
+  "vehicleType": "small",
+  "preferredTime": "2",
+  "description": "Load details",
+  "status": "created",
+  "createdDate": "2025-01-07"
+}
+```
+
+### Error Response:
+  - Status: `Error status code`
+  - Body: error object.
+
+Example Error Response:
+```json
+{
+ "title": "Error title",
+ "detail": "Error message",
+ "statusCode": 500
+}
+```
+
