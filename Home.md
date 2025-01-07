@@ -86,7 +86,7 @@ GET /user/getOrder/{userId}
 
 ### Request:
   - Path: 
-   -userId(Integer): 1
+     - userId(Integer): 1
 
 Example Request
 ```http
