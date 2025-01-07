@@ -2,7 +2,7 @@
 
 ## POST /login 
 ```http 
-POST  /login?username=john.doe&password=password123
+POST  /login
 ```
 - **Description**: Authenticates the user using the provided username and password.
 
