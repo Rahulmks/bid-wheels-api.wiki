@@ -41,9 +41,9 @@ Example Response:
 }
 ```
 
-## 2. POST /createOrder/{userId}
+## 2. POST user/createOrder/{userId}
 ```http
-POST /createOrder/{userId}
+POST user/createOrder/{userId}
 ```
 - **Description**: Creating a new order by the user
 
