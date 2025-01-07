@@ -2,7 +2,11 @@
 # API Endpoints
 
 ## POST/login
-- **Description**: Authenticate username and Password.
+- **Description**: Authenticates the user using the provided username and password.
+### Request:
+- **Body**:
+  - **username** (string): The username of the user.
+  - **password** (string): The password associated with the user.
 - **Response**:
   - Status: `200 OK`
   - Body: An array of user objects.
