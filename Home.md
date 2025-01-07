@@ -11,7 +11,7 @@
 Example Request (with query parameters in the URL):
 ```http
 POST /login?username=john.doe&password=password123
-
+```
 ### Response
 - **JSON Body**:
   ```json
